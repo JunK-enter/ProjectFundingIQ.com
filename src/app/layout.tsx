@@ -66,6 +66,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${sans.variable} ${serif.variable} h-full`}
       suppressHydrationWarning
     >
+      <head>
+        <script
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_da48f725257b47b1b2371fd54cfc0358"
+        />
+      </head>
       <body
         className="flex min-h-full flex-col bg-white font-sans text-ink antialiased"
         suppressHydrationWarning
